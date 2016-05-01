@@ -1,4 +1,4 @@
-FusionEngine is a lightweight and fast game engine and aimed for small teams.
+Welcome to FusionEngine wiki!
 
 * [Build Instructions](https://github.com/demiurghg/FusionEngine/wiki/Build-Instructions)
 * [Quick Start](https://github.com/demiurghg/FusionEngine/wiki/Quick-Start)
