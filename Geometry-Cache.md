@@ -9,7 +9,7 @@ int              file formar version (must be 1)
 ----------------------------------------------------
 FourCC           texture section ("TEX0")
 int              number of textures
-string,string[]  texture names
+string,string[]  material & texture names
 
 ----------------------------------------------------
 FourCC           indices section ("IDX0")
