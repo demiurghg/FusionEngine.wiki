@@ -20,7 +20,7 @@ int[]              indices data
 ----------------------------------------------------------
 FourCC             subset section ("SBST")
 int                number of subsets
-(int,int)[]        start index, index count
+(int,int,int)[]        start index, index count, Material Index
 
 ----------------------------------------------------------
 FourCC             animated data section ("ANIM")
